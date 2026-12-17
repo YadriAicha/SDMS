@@ -1,6 +1,6 @@
 
-from app.modules.destinataire.models import Destinataire
-from app.modules.destinataire.schemas import (
+from app.modules.destinataires.models import Destinataire
+from app.modules.destinataires.schemas import (
     DestinataireCreate,
     DestinataireUpdate,
     DestinataireResponse

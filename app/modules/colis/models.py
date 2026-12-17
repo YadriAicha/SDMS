@@ -12,7 +12,6 @@ from sqlalchemy import (
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.core.database import Base
-from app.modules.colis.historique_models import HistoriqueLivraison
 from app.modules.colis.enums import StatutColis, PrioriteColis
 
 

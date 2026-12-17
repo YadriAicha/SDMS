@@ -1,6 +1,6 @@
 
 from app.modules.colis.models import Colis
-from app.modules.colis.colis_schemas import (
+from app.modules.colis.schemas import (
     ColisCreate,
     ColisUpdate,
     ColisResponse

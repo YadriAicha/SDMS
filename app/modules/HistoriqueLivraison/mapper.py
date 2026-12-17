@@ -1,6 +1,6 @@
 
-from app.modules.colis.historique_models import HistoriqueLivraison
-from app.modules.colis.historique_schemas import HistoriqueResponse
+from app.modules.HistoriqueLivraison.models import HistoriqueLivraison
+from app.modules.HistoriqueLivraison.schemas import HistoriqueResponse
 
 
 def historique_model_to_response(
