@@ -71,7 +71,7 @@ class ZoneService:
         limit: int = 100
     ) -> list[ZoneResponse]:
 
-        zones = self.repository.get_all(
+        zones = self.repository.get_all_zone(
             skip=skip,
             limit=limit
         )

@@ -27,7 +27,7 @@ from app.modules.HistoriqueLivraison.mapper import (
 )
 
 from app.modules.zones.repository import ZoneRepository
-from app.modules.clients.repository import ClientExpediteurRepository
+from app.modules.clients.repository import ClientRepository
 from app.modules.destinataires.repository import DestinataireRepository
 from app.modules.livreurs.repository import LivreurRepository
 
@@ -49,7 +49,7 @@ class ColisService:
         self.historique_repository = HistoriqueLivraisonRepository(db)
 
         self.zone_repository = ZoneRepository(db)
-        self.client_repository = ClientExpediteurRepository(db)
+        self.client_repository = ClientRepository(db)
         self.destinataire_repository = DestinataireRepository(db)
         self.livreur_repository = LivreurRepository(db)
 

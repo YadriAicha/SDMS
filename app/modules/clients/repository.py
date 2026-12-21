@@ -5,7 +5,7 @@ from sqlalchemy.orm import Session
 from app.modules.clients.models import ClientExpediteur
 
 
-class ClientExpediteurRepository:
+class ClientRepository:
 
     def __init__(self, db: Session):
         self.db = db

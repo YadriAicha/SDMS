@@ -42,3 +42,7 @@ class ColisResponse(BaseModel):
     chemin_preuve_livraison: str | None
 
     model_config = ConfigDict(from_attributes=True)
+
+class ChangerStatutRequest(BaseModel):
+    livreur_id: int
+    commentaire: str | None = None

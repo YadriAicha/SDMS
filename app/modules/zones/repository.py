@@ -10,7 +10,7 @@ class ZoneRepository:
     # CREATE : ajouter une nouvelle zone
     def create(self ,zone :Zone)-> Zone:
         self.db.add(zone)
-        self.db.flush(zone)
+        self.db.flush(objects=None)
         return zone
     
     # READ : récupérer une zone par son ID
@@ -29,7 +29,7 @@ class ZoneRepository:
             select(Zone)
             .offset(skip)
             .limit(limit)
-            .orderby(Zone.id)
+            .order_by(Zone.id)
         )
         return list(self.db.scalars(statement).all())
        
