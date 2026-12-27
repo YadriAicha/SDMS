@@ -1,5 +1,5 @@
 
-from app.modules.destinataires.models import Destinataire
+from app.modules.destinataires.model import Destinataire
 from app.modules.destinataires.schemas import (
     DestinataireCreate,
     DestinataireUpdate,

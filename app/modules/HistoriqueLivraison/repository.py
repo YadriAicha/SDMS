@@ -2,7 +2,7 @@
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from app.modules.HistoriqueLivraison.models import HistoriqueLivraison
+from app.modules.HistoriqueLivraison.model import HistoriqueLivraison
 
 
 class HistoriqueLivraisonRepository:

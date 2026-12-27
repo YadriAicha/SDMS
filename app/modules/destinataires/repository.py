@@ -2,7 +2,7 @@
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from app.modules.destinataires.models import Destinataire
+from app.modules.destinataires.model import Destinataire
 
 
 class DestinataireRepository:

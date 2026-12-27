@@ -20,5 +20,5 @@ class Zone(Base):
         nullable=False
     )
 
-    livreurs = relationship("Livreur", back_populates="zone")
+    livreur = relationship("Livreur", back_populates="zone")
     colis = relationship("Colis", back_populates="zone")

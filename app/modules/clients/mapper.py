@@ -1,5 +1,5 @@
 
-from app.modules.clients.models import ClientExpediteur
+from app.modules.clients.model import ClientExpediteur
 from app.modules.clients.schemas import (
     ClientCreate,
     ClientUpdate,

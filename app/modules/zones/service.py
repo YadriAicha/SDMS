@@ -2,7 +2,7 @@
 from sqlalchemy.orm import Session
 
 from app.modules.zones.repository import ZoneRepository
-from app.modules.zones.schemas import (
+from app.modules.zones.schema import (
     ZoneCreate,
     ZoneUpdate,
     ZoneResponse

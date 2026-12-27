@@ -1,5 +1,5 @@
-from app.modules.zones.schemas import ZoneCreate ,ZoneResponse ,ZoneUpdate
-from app.modules.zones.models import Zone
+from app.modules.zones.schema import ZoneCreate ,ZoneResponse ,ZoneUpdate
+from app.modules.zones.model import Zone
 
 
 def zone_create_to_model(schema: ZoneCreate)-> Zone:

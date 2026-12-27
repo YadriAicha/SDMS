@@ -20,5 +20,6 @@ class Livreur(Base):
         nullable=False
     )
 
-    zone = relationship("Zone", back_populates="livreurs")
+    zone = relationship("Zone", back_populates="livreur")
     colis = relationship("Colis", back_populates="livreur")
+    utilisateur =relationship("Utilisateur" ,back_populates="livreur")

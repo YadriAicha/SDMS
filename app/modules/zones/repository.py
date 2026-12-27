@@ -1,5 +1,5 @@
 from sqlalchemy.orm import session
-from app.modules.zones.models import Zone
+from app.modules.zones.model import Zone
 from sqlalchemy import select
 
 

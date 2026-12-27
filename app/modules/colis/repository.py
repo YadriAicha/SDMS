@@ -2,7 +2,7 @@
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from app.modules.colis.models import Colis
+from app.modules.colis.model import Colis
 
 
 class ColisRepository:

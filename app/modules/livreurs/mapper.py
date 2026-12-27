@@ -1,5 +1,5 @@
 
-from app.modules.livreurs.models import Livreur
+from app.modules.livreurs.model import Livreur
 from app.modules.livreurs.schemas import (
     LivreurCreate,
     LivreurUpdate,

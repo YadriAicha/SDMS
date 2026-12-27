@@ -2,7 +2,7 @@
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from app.modules.clients.models import ClientExpediteur
+from app.modules.clients.model import ClientExpediteur
 
 
 class ClientRepository:

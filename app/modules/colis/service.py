@@ -1,9 +1,9 @@
 
 from sqlalchemy.orm import Session
 
-from app.modules.colis.models import Colis
+from app.modules.colis.model import Colis
 from app.modules.colis.enums import StatutColis
-from app.modules.HistoriqueLivraison.models import HistoriqueLivraison
+from app.modules.HistoriqueLivraison.model import HistoriqueLivraison
 
 from app.modules.colis.repository import ColisRepository
 from app.modules.HistoriqueLivraison.repository import (

@@ -2,7 +2,7 @@
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from app.modules.livreurs.models import Livreur
+from app.modules.livreurs.model import Livreur
 
 
 class LivreurRepository:

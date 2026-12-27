@@ -21,3 +21,5 @@ class ClientExpediteur(Base):
     adresse: Mapped[str] = mapped_column(String(255), nullable=False)
 
     colis = relationship("Colis", back_populates="client_expediteur")
+    utilisateur =relationship("Utilisateur" ,back_populates="client")
+

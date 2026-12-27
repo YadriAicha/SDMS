@@ -1,5 +1,5 @@
 
-from app.modules.HistoriqueLivraison.models import HistoriqueLivraison
+from app.modules.HistoriqueLivraison.model import HistoriqueLivraison
 from app.modules.HistoriqueLivraison.schemas import HistoriqueResponse
 
 
